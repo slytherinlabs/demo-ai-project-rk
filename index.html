@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>AI Text Analyzer - Gemini Powered</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<div class="app">
+			<h1>🤖 AI Text Analyzer</h1>
+			<p class="subtitle">
+				Powered by Google Gemini • Paste text for instant insights
+			</p>
+
+			<div class="api-key-section">
+				<label>🔑 Gemini API Key (get from aistudio.google.com)</label><br />
+				<input
+					id="api-key"
+					placeholder="AIza...your-key-here"
+					autocomplete="off"
+				/>
+			</div>
+
+			<div class="toolbar">
+				<select id="mode">
+					<option value="summary">Short Summary</option>
+					<option value="bullets">Bullet Points</option>
+					<option value="keypoints">Key Insights</option>
+					<option value="sentiment">Sentiment Analysis</option>
+					<option value="code-review">Code Review</option>
+					<option value="improve">Improve Writing</option>
+				</select>
+				<button onclick="clearChat()">🗑️ Clear</button>
+			</div>
+
+			<form id="form">
+				<textarea
+					id="input"
+					placeholder="Paste article, code, notes, or anything...&#10;&#10;Example: 'const sum = arr.reduce((a,b)=>a+b)'"
+					required
+				></textarea>
+				<button type="submit" disabled>✨ Analyze</button>
+			</form>
+
+			<div class="chat-box" id="chat"></div>
+			<script src="script.js"></script>
+		</div>
+	</body>
+</html>
